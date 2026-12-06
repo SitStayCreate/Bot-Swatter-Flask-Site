@@ -1,13 +1,19 @@
-To install Flask in a virtual environment run the following in a bash console:
+To install Flask in a virtual environment, run the following in a bash console:
 chmod 755 install_flask.sh
 ./install_flask.sh
 
-To run Bot-Swatter-Flask-Site in a test environment run the following in a bash console:
+To run Bot-Swatter-Flask-Site in a test environment, run the following in a bash console:
 chmod 755 start_server.sh
 ./start_server.sh
 
+To restart Bot-Swatter-Flask-Site in a test environment after running, run the following in a bash console:
+chmod 755 start_server.sh
+./restart_server.sh
+
 Please note, once you have changed permissions with chmod on the start_serve.sh file,
 you can skip running this in the future.
+
+Same thing with the restart_server.sh file.
 
 Navigate to http://127.0.0.1:5000/ to load the site.
 To terminate the WSGI server, press Ctrl+C in the console.
