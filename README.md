@@ -1,7 +1,7 @@
 # Bot-Swatter-Flask-Site
 A flask demo of the BotSwatter utility with Require.js
 
-An example of how to combine the BotSwatter utility with Require-JS-Enabled-For-HTML-Form-Submission
+An example of how to combine the BotSwatter utility with Require.js
 
 login.html, welcome.html, botswatter.py and Require.js are licensed under an Apache 2.0 copy-left license. You are free to use these and make derivative works for commercial and non-commercial use without making your source code open-source.
 
