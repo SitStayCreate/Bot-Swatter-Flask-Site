@@ -2,6 +2,11 @@ import {BotSwatter} from "./BotSwatter.js";
 
 function postData(path) {
 
+    // IT Admins: Update these to reflect your HTML elements
+    var usernameTextFieldID = "username";
+    var passwordTextFieldID = "password";
+    var submitButtonID = "submit";
+
     // Create form
     const form = document.createElement('form');
 
@@ -11,9 +16,9 @@ function postData(path) {
     // Set path
     form.action = path;
 
-    const emailElement = document.getElementById("username");
-    const passwordElement = document.getElementById("password");
-    const buttonElement = document.getElementById("submit");
+    const emailElement = document.getElementById(usernameTextFieldID);
+    const passwordElement = document.getElementById(passwordTextFieldID);
+    const buttonElement = document.getElementById(submitButtonID);
 
     form.appendChild(emailElement);
     form.appendChild(passwordElement);
@@ -24,12 +29,15 @@ function postData(path) {
 }
 
 function main(){
-    const send_button = document.getElementById("submit");
+    // IT Admins: Update these to reflect your HTML elements
+    var usernameTextFieldID = "username";
+    var submitButtonID = "submit";
+    const send_button = document.getElementById(submitButtonID);
 
 
     send_button.addEventListener('click', () => {
         // Get email element
-        const emailElement = document.getElementById("username");
+        const emailElement = document.getElementById(usernameTextFieldID);
         // Get value from email element
         const email = emailElement.value;
         // Test with BotSwatter
