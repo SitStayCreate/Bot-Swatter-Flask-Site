@@ -23,3 +23,4 @@ including lawsuits and arbitration. Use at your own perile.
 You can find these and more information in the following repos: 
 https://github.com/SitStayCreate/JSBlackListFactory 
 https://github.com/SitStayCreate/Javascript-Email-Validator
+https://github.com/SitStayCreate/Require-JS
