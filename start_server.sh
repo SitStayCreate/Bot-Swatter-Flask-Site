@@ -1,1 +1,1 @@
-flask --app flashcards run
+flask --app botswatter run
