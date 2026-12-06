@@ -1,6 +1,6 @@
 import {BotSwatter} from "./BotSwatter.js";
 
-function postData(path) {
+function postData() {
 
     // IT Admins: Update these to reflect your HTML elements
     var usernameTextFieldID = "username";
@@ -12,9 +12,6 @@ function postData(path) {
 
     // Set method to post by default
     form.method = 'post';
-
-    // Set path
-    form.action = path;
 
     const emailElement = document.getElementById(usernameTextFieldID);
     const passwordElement = document.getElementById(passwordTextFieldID);
@@ -43,7 +40,7 @@ function main(){
         // Test with BotSwatter
         if(BotSwatter(email)){
             // Submit form
-            postData('http://127.0.0.1:5000/');
+            postData();
         }
     })
 }
