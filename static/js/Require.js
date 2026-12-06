@@ -1,7 +1,5 @@
 import {BotSwatter} from "./BotSwatter.js";
 
-const send_button = document.getElementById("submit");
-
 function postData(path) {
 
     // Create form
@@ -25,18 +23,24 @@ function postData(path) {
     form.submit();
 }
 
+function main(){
+    const send_button = document.getElementById("submit");
 
-send_button.addEventListener('click', () => {
-    // Get email element
-    const emailElement = document.getElementById("username");
-    // Get value from email element
-    const email = emailElement.value;
-    // Test with BotSwatter
-    if(BotSwatter(email)){
-        // Submit form
-        postData('http://127.0.0.1:5000/');
-    }
-})
+
+    send_button.addEventListener('click', () => {
+        // Get email element
+        const emailElement = document.getElementById("username");
+        // Get value from email element
+        const email = emailElement.value;
+        // Test with BotSwatter
+        if(BotSwatter(email)){
+            // Submit form
+            postData('http://127.0.0.1:5000/');
+        }
+    })
+}
+
+main();
 /* Attribution:
 This content was created from a geeksforgeeks.org tutorial.
 https://www.geeksforgeeks.org/javascript/javascript-post-request-like-a-form-submit/
