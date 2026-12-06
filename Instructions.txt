@@ -7,7 +7,7 @@ chmod 755 start_server.sh
 ./start_server.sh
 
 To restart Bot-Swatter-Flask-Site in a test environment after running, run the following in a bash console:
-chmod 755 start_server.sh
+chmod 755 restart_server.sh
 ./restart_server.sh
 
 Please note, once you have changed permissions with chmod on the start_serve.sh file,
