@@ -1,1 +1,2 @@
-#TODO: Script to configure a flask environment
+python3 -m venv .venv
+python3 -m pip install flask
