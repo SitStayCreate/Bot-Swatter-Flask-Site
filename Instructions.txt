@@ -17,3 +17,5 @@ Same thing with the restart_server.sh file.
 
 Navigate to http://127.0.0.1:5000/ to load the site.
 To terminate the WSGI server, press Ctrl+C in the console.
+
+-Joker & Ginz
