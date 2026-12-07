@@ -5,7 +5,7 @@ An example of how to combine the BotSwatter utility with Require.js
 
 login.html, welcome.html, botswatter.py and Require.js are licensed under an Apache 2.0 copy-left license. You are free to use these and make derivative works for commercial and non-commercial use without making your source code open-source.
 
-BotSwatter.js and BlackList.js are licensed under a SitStayCreate copy-right license. The
+BotSwatter.js, BlackList.js, TLDs.js, and WhiteList.js are licensed under a SitStayCreate copy-right license. The
 terms are listed below:
 
 This code may be used for commercial and non-commercial uses provided the following conditions are met:
