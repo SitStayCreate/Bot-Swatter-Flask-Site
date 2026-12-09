@@ -1,1 +1,1 @@
-flask --app botswatter run
+flask --app botswatter run --debug
