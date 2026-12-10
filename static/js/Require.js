@@ -1,4 +1,5 @@
 import {BotSwatter} from "./BotSwatter.js";
+import {Config} from "./Config.js";
 
 function postData() {
 
@@ -37,8 +38,11 @@ function main(){
         const emailElement = document.getElementById(usernameTextFieldID);
         // Get value from email element
         const email = emailElement.value;
+        // Toggle blacklists/whitelists
+        // blackListDomains, blackListTLDs, blackListUsers, whiteListTLDs
+        var config = new Config(true, true, true, true);
         // Test with BotSwatter
-        if(BotSwatter(email)){
+        if(BotSwatter(email, config)){
             // Submit form
             postData();
         }
