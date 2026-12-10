@@ -39,8 +39,8 @@ function main(){
         // Get value from email element
         const email = emailElement.value;
         // Toggle blacklists/whitelists
-        // blackListDomains, blackListTLDs, blackListUsers, whiteListTLDs
-        var config = new Config(true, true, true, true);
+        // blackListDomains, blackListTLDs, blackListUsers, blackListDomains, whiteListTLDs
+        var config = new Config(true, true, true, true, true);
         // Test with BotSwatter
         if(BotSwatter(email, config)){
             // Submit form
