@@ -1,4 +1,4 @@
-/* Created by SitStayCreate LLC - December 10, 2026
+/* Created by SitStayCreate LLC - December 11, 2026
 ###Licensing provided by terms below###
 This code may be used for commercial and non-commercial users provided the following conditions are met:
 
@@ -11,7 +11,11 @@ any legal recourse including lawsuits and arbitration. Use at your own perile.
 5) This code may not be used to train LLMs also known as AI or for any other kind of code generation tools.
 6) Violations of these terms of use will result in the permanent revocation of this license.
 7) By using this code, you waive your right to a civil lawsuit and must agree to arbitration by the creators (SitStayCreate LLC).*/export function BlackListUsers(){
-}BlackListUsers.prototype.getaUsers = function() {
+}BlackListUsers.prototype.get8Users = function() {
+    return ["*bot*"];
+};
+
+BlackListUsers.prototype.getaUsers = function() {
     return ["0"];
 };
 
@@ -88,11 +92,11 @@ BlackListUsers.prototype.getsUsers = function() {
 };
 
 BlackListUsers.prototype.gettUsers = function() {
-    return ["test"];
+    return ["test*"];
 };
 
 BlackListUsers.prototype.getuUsers = function() {
-    return ["user"];
+    return ["user*"];
 };
 
 BlackListUsers.prototype.getvUsers = function() {
