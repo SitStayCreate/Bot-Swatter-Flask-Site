@@ -13,15 +13,19 @@ function postData() {
     // Set method to post by default
     form.method = 'post';
 
+    // Get input fields from your HTML login or registration page
     const emailElement = document.getElementById(usernameTextFieldID);
     const passwordElement = document.getElementById(passwordTextFieldID);
     const buttonElement = document.getElementById(submitButtonID);
 
+    // Add them to the form
     form.appendChild(emailElement);
     form.appendChild(passwordElement);
     form.appendChild(buttonElement);
 
+    // Add the form to the document
     document.body.appendChild(form);
+    // Submit the form via POST
     form.submit();
 }
 
@@ -31,7 +35,7 @@ function main(){
     var submitButtonID = "submit";
     const send_button = document.getElementById(submitButtonID);
 
-
+    // Add a listener that fires on mouse clicks
     send_button.addEventListener('click', () => {
         // Get email element
         const emailElement = document.getElementById(usernameTextFieldID);
