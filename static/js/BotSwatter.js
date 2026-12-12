@@ -27,6 +27,7 @@ function checkWhiteListedPairs(emailDict, whiteList){
     for(var counter=0; counter<pairList.length; counter++){
         // Retrieve a whitelisted pair
         var whiteListedPair = pairList[counter];
+        whiteListedPair = whiteListedPair.toLowerCase();
         // If pair has a wildcard for its TLD
         if(whiteListedPair.includes("*")){
             // Split it on the wildcard and assign it to itself
@@ -59,6 +60,7 @@ function checkWhiteListedTLDs(emailDict, whiteList){
     for(var counter=0; counter<tldList.length; counter++){
         // Retrieve a whitelisted TLD
         var whiteListedTLD = tldList[counter];
+        whiteListedTLD = whiteListedTLD.toLowerCase();
         // Compare TLD against the whitelisted TLD
         if(TLD === whiteListedTLD) {
             return true;
@@ -98,6 +100,7 @@ function checkBlackListedPairs(emailDict, blackList){
     for(var counter=0; counter<pairList.length; counter++){
         // Retrieve a blacklisted pair
         var blackListedPair = pairList[counter];
+        blackListedPair = blackListedPair.toLowerCase();
         // Compare pair against the blacklisted pair
         if(pair === blackListedPair) {
             return true;
@@ -123,6 +126,7 @@ function checkBlackListedUsers(emailDict, blackList){
     for(var counter=0; counter<userNameList.length; counter++){
         // Retrieve a blacklisted username
         var blackListedUser = userNameList[counter];
+        blackListedUser = blackListedUser.toLowerCase();
         // check for a wildcard at the end of the string
         if(blackListedUser.endsWith("*")){
             // Split it on the wildcard and assign it to itself
@@ -150,6 +154,7 @@ function checkBlackListedUsers(emailDict, blackList){
     for(var counter=0; counter<wildcardList.length; counter++){
         // Retrieve a blacklisted username
         var blackListedUser = wildcardList[counter];
+        blackListedUser = blackListedUser.toLowerCase();
         // If string ends with wildcard, search for it in the username
         if(blackListedUser.endsWith("*")){
             // Split it on the wildcard and assign it to itself
