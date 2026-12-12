@@ -15,6 +15,24 @@ any legal recourse including lawsuits and arbitration. Use at your own perile.
 6) Violations of these terms of use will result in the permanent revocation of this license.
 7) By using this code, you waive your right to a civil lawsuit and must agree to arbitration by the creators (SitStayCreate LLC).*/
 
+function checkWhiteListedEmails(email, whiteList){
+    // Get an emailList from the whiteList
+    var emailList = whiteList.getEmails(email);
+
+    // Pass thru using whitelisted Emails
+    for(var counter=0; counter<emailList.length; counter++){
+        // Retrieve a whitelisted Email
+        var whiteListedEmail = emailList[counter];
+        whiteListedEmail = whiteListedEmail.toLowerCase();
+        // Compare TLD against the whitelisted TLD
+        if(email === whiteListedEmail) {
+            return true;
+        }
+    }
+    
+    return false;
+}
+
 function checkWhiteListedPairs(emailDict, whiteList){
     // Get domain + TLD pair
     var pair = emailDict["domainName"];
@@ -235,6 +253,11 @@ export function BotSwatter(email){
 
     // Instantiate a BlackList prototype
     var blackList = new BlackList();
+
+    // If email is whitelisted, pass thru
+    if(checkWhiteListedEmails(email, whiteList)){
+        return true;
+    }
 
     // If email is not in the WhiteList, swat bots
     if(!checkWhiteListedPairs(emailDict, whiteList)){
