@@ -14,3 +14,7 @@ def success():
                            )
     else:
         return render_template('login.html')
+
+@app.route('/redirect')
+def redirect():
+    return render_template('redirect.html')
