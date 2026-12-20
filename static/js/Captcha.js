@@ -43,7 +43,7 @@ function updateHTML(captcha) {
         return true;
     }
     else {
-        let s = document.getElementById("key").innerHTML = "not Matched";
+        let s = document.getElementById("key").innerHTML = "Captcha incorrect, please try again";
         generateCaptcha(captcha);
         return false;
     }

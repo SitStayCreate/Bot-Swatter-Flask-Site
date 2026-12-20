@@ -22,20 +22,26 @@
     This is an example of how to require JavaScript to be enabled for form submission.
 </p>
 <div>
-    <label for="username">Username:</label>
-    <input type="text" id="username" name="username" required>
-
-    <label for="password">Password:</label>
-    <input type="password" id="password" name="password" required>
-    <div id="captcha-input-div" class="inline">
-        <input type="text" id="captcha-input" placeholder="Captcha code" />
-    </div>
-
-    <div id="refresh-captcha" class="inline">
-        <i class="fas fa-sync"></i>
-    </div>
-    <div id="captcha" class="inline" selectable="False"></div>
-    <button id="submit">Submit</button>
+    <p>
+        <input type="text" id="username" name="username" placeholder="username" required>
+    </p>
+    <p>
+        <input type="password" id="password" name="password" placeholder="password" required>
+    </p>
+    <p>
+        <div id="captcha-input-div" class="inline">
+            <input type="text" id="captcha-input" placeholder="Captcha code" />
+        </div>
+    </p>
+    <p>
+        <div id="captcha" class="inline" selectable="False"></div>
+        <div id="refresh-captcha" class="inline">
+            <i class="fas fa-sync"></i>
+        </div>
+    </p>
+    <p>
+        <button id="submit">Submit</button>
+    </p>
     <p id="key"></p>
 </div>
 </body>
