@@ -1,4 +1,5 @@
 import {BotSwatter} from "./BotSwatter.js";
+import {captchaTools} from "./Captcha.js";
 
 function postData() {
 
@@ -13,19 +14,15 @@ function postData() {
     // Set method to post by default
     form.method = 'post';
 
-    // Get input fields from your HTML login or registration page
     const emailElement = document.getElementById(usernameTextFieldID);
     const passwordElement = document.getElementById(passwordTextFieldID);
     const buttonElement = document.getElementById(submitButtonID);
 
-    // Add them to the form
     form.appendChild(emailElement);
     form.appendChild(passwordElement);
     form.appendChild(buttonElement);
 
-    // Add the form to the document
     document.body.appendChild(form);
-    // Submit the form via POST
     form.submit();
 }
 
@@ -34,18 +31,33 @@ function main(){
     var usernameTextFieldID = "username";
     var submitButtonID = "submit";
     const send_button = document.getElementById(submitButtonID);
+    // From Old-School-Captcha
+    // Create Captcha code
+    captchaTools("generateCaptcha");
+    // Assign click to refresh button
+    const refresh = document.getElementById("refresh-captcha");
+    refresh.addEventListener("click", () => {
+        captchaTools('generateCaptcha');
+    });
+    
+    const submit = document.getElementById("submit");
+    submit.addEventListener("click", () => {
+        captchaTools('updateHTML');
+    });
 
-    // Add a listener that fires on mouse clicks
+
     send_button.addEventListener('click', () => {
         // Get email element
         const emailElement = document.getElementById(usernameTextFieldID);
         // Get value from email element
         const email = emailElement.value;
-
-        // Test with BotSwatter
-        if(BotSwatter(email)){
-            // Submit form
-            postData();
+        // Test captcha
+        if(captchaTools('updateHTML')){
+            // Test with BotSwatter
+            if(BotSwatter(email)){
+                // Submit form
+                postData();
+            }
         }
     })
 }
