@@ -1,3 +1,4 @@
+// Select the node that will be observed for mutations
 const targetNode = document.body
 
 // Options for the observer (which mutations to observe)
@@ -23,6 +24,12 @@ const callback = (mutationList, observer) => {
         // Optional: Filter for HTML elements only (ignores text/whitespace nodes)
         if (node.nodeType === Node.ELEMENT_NODE) {
           if(node.matches('body')){
+            window.location.href = "/";
+          }
+          if(node.matches('footer')){
+            window.location.href = "/";
+          }
+          if(node.matches('head')){
             window.location.href = "/";
           }
         }
