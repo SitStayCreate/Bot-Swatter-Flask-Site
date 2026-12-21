@@ -1,27 +1,36 @@
+div, input {
+  box-sizing: border-box;
+  width: 100%; /* or your desired fixed width, e.g., 300px */
+}
+
+.block {
+  display: block;
+  width: 20%;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid black;
+}
+
+.no-border-block{
+    display: block;
+    width: 20%;
+    cursor: pointer;
+}
+
+#captcha-input{
+    width: 92%;
+}
+
 #captcha{
-    margin-right: 10px;
-    box-shadow: 5px 5px 5px 5px gray;
-    width: 120px;;
-    padding: 20px;
-    font-weight: 400;
-    padding-bottom: 0px;
-    height: 40px;
     user-select: none;
     text-decoration:line-through;
     font-style: italic;
     font-size: x-large;
-    border: aqua 2px solid;
-    
+    border: black 1px solid;
+    text-align: center;
 }
-#captcha-input-div{
-    box-shadow: 5px 5px 5px 5px gray;
-    width:auto;
-    margin-right: 10px;
-    border: aqua 2px solid;
-}
-#captcha-input{
-    border:1px black solid;
-}
-.inline{
-    display:inline-block;
+#key{
+    display: block;
+    width: 20%;
+    text-align: center;
 }

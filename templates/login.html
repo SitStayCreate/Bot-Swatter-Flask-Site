@@ -21,29 +21,27 @@
 <p>
     This is an example of how to require JavaScript to be enabled for form submission.
 </p>
-<div>
-    <p>
-        <input type="text" id="username" name="username" placeholder="username" required>
-    </p>
-    <p>
-        <input type="password" id="password" name="password" placeholder="password" required>
-    </p>
-    <p>
-        <div id="captcha-input-div" class="inline">
-            <input type="text" id="captcha-input" placeholder="Captcha code" />
-        </div>
-    </p>
-    <p>
-        <div id="captcha" class="inline" selectable="False"></div>
-        <div id="refresh-captcha" class="inline">
-            <i class="fas fa-sync"></i>
-        </div>
-    </p>
-    <p>
-        <button id="submit">Submit</button>
-    </p>
-    <p id="key"></p>
-</div>
+    <div class="container-div">
+        <p>
+            <input type="text" id="username" name="username" class="block" placeholder="username" required>
+        </p>
+        <p>
+            <input type="password" id="password" class="block" name="password" placeholder="password" required>
+        </p>
+        <p>
+            <div id="captcha" selectable="False" class="block"></div>
+        <p>
+            <div class="no-border-block">
+                <input type="text" id="captcha-input" placeholder="Captcha code"/>
+                <i id="refresh-captcha" class="fas fa-sync"></i>
+            </div>
+        </p>
+        </p>
+        <p>
+            <button id="submit" class="block">Submit</button>
+        </p>
+        <p id="key"></p>
+    </div>
 </body>
     <footer>
         <script src="static/js/ObserverScript.js"></script>
