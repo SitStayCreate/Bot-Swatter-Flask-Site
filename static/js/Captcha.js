@@ -71,6 +71,10 @@ export function createCaptchaImage(container){
     div.style.fontSize = "x-large";
     div.style.border = "black 1px solid";
     div.style.textAlign = "center";
+    div.style.display = "block";
+    div.style.width = "100%";
+    div.style.borderRadius = "6px";
+    // Delete this line
     div.classList.add("block");
     paragraph.appendChild(div);
     container.appendChild(paragraph);
