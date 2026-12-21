@@ -32,14 +32,6 @@ div, input {
     border: 1px solid black;
 }
 
-#captcha{
-    user-select: none;
-    text-decoration:line-through;
-    font-style: italic;
-    font-size: x-large;
-    border: black 1px solid;
-    text-align: center;
-}
 #key{
     display: block;
     width: 100%;

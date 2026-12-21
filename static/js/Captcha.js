@@ -20,7 +20,6 @@ function generateCaptcha(captcha) {
     // Clear old input
     document.getElementById("captcha-input").value = "";
 
-
     // Store generated input
     captcha.innerHTML = randomString();
 }
@@ -49,13 +48,72 @@ function updateHTML(captcha) {
     }
 }
 
-export function captchaTools(mode){
-    // Access the element to store
-    // the generated captcha
-    var captcha = document.getElementById("captcha");
+export function captchaTools(mode, captcha){
     if(mode === "updateHTML"){
         return updateHTML(captcha);
     } else if (mode === "generateCaptcha"){
         generateCaptcha(captcha);
     }
+}
+
+export function createCaptchaImage(container){
+    const paragraph = document.createElement("p");
+    // Create div
+    const div = document.createElement("div");
+    div.id = randomString();
+    // Disable selection
+    // Standard syntax (modern browsers)
+    div.style.userSelect = 'none';
+    // Optional: Safari / older WebKit fallback
+    div.style.webkitUserSelect = 'none';
+    div.style.textDecoration = "line-through";
+    div.style.fontStyle = "italic";
+    div.style.fontSize = "x-large";
+    div.style.border = "black 1px solid";
+    div.style.textAlign = "center";
+    div.classList.add("block");
+    paragraph.appendChild(div);
+    container.appendChild(paragraph);
+    return div;
+}
+
+export function createCaptchaField(container){
+    const paragraph = document.createElement("p");
+    // Create div
+    const div = document.createElement("div");
+    div.classList.add("no-border-block");
+    // Create Text Input
+    const input = document.createElement("input");
+    input.placeholder = "Captcha code";
+    input.id = "captcha-input";
+    input.required = true;
+    // Create i element
+    const i = document.createElement("i");
+    i.id = "refresh-captcha";
+    i.classList.add("fas");
+    i.classList.add("fa-sync");
+    i.style.margin = "3px";
+    div.appendChild(input);
+    div.appendChild(i);
+    paragraph.appendChild(div);
+    container.appendChild(paragraph);
+    return input;
+}
+
+export function createSubmitButton(container){
+    const paragraph = document.createElement("p");
+    const submitButton = document.createElement("button");
+    submitButton.id = "submit";
+    submitButton.innerHTML = "Submit";
+    submitButton.classList.add("block");
+    paragraph.appendChild(submitButton);
+    container.appendChild(paragraph);
+    return submitButton;
+}
+
+export function createErrorMessage(container){
+    const errorMessage = document.createElement("p");
+    errorMessage.id = "key";
+    container.appendChild(errorMessage);
+    return errorMessage;
 }
